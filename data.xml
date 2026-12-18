@@ -696,6 +696,22 @@
                 <media>Agatha All Along</media>
             </minorPrereqs>
         </media>
+        <media>
+            <title>Avengers: Doomsday</title>
+            <type>Film</type>
+            <majorPrereqs>
+                <media>Avengers: Endgame</media>
+                <media>The Fantastic Four: First Steps</media>
+                <media>X-Men</media>
+                <media>Thunderbolts*</media>
+                <media>Loki</media>
+            </majorPrereqs>
+            <minorPrereqs>
+                <media>Black Panther: Wakanda Forever</media>
+                <media>Shang-Chi and the Legend of the Ten Rings</media>
+                <prereq>Deadpool</prereq>
+            </minorPrereqs>
+        </media>
     </mediaData>
     <prereqData>
         <prereq>
@@ -793,6 +809,7 @@
                 <media>Avengers: Infinity War</media>
                 <media>Avengers: Endgame</media>
                 <media>Thor: Love and Thunder</media>
+                <media>Avengers: Doomsday</media>
             </appearances>
         </prereq>
         <prereq>
@@ -830,6 +847,7 @@
                 <media>Avengers: Age of Ultron</media>
                 <media>Captain America: Civil War</media>
                 <media>Avengers: Endgame</media>
+                <media>Avengers: Doomsday</media>
             </appearances>
         </prereq>
         <prereq>
@@ -848,6 +866,7 @@
                 <media>Avengers: Age of Ultron</media>
                 <media>Captain America: Civil War</media>
                 <media>Avengers: Endgame</media>
+                <media>Avengers: Doomsday</media>
             </appearances>
         </prereq>
         <prereq>
@@ -889,6 +908,7 @@
                 <media>Captain America: Civil War</media>
                 <media>The Falcon and the Winter Soldier</media>
                 <media>Captain America: Brave New World</media>
+                <media>Avengers: Doomsday</media>
             </appearances>
         </prereq>
         <prereq>
@@ -925,6 +945,7 @@
                 <media>Ant-Man and the Wasp</media>
                 <media>Avengers: Endgame</media>
                 <media>Ant-Man and the Wasp: Quantumania</media>
+                <media>Avengers: Doomsday</media>
             </appearances>
         </prereq>
         <prereq>
@@ -953,6 +974,13 @@
                 <media>Spider-Man: Far From Home</media>
                 <media>Spider-Man: No Way Home</media>
                 <media>Spider-Man: Brand New Day</media>
+            </appearances>
+        </prereq>
+        <prereq>
+            <title>Deadpool</title>
+            <appearances>
+                <media>Deadpool</media>
+                <media>Deadpool & Wolverine</media>
             </appearances>
         </prereq>
         <prereq>
@@ -1013,6 +1041,7 @@
                 <media>Hawkeye</media>
                 <media>Thunderbolts*</media>
                 <media>Spider-Man: Brand New Day</media>
+                <media>Avengers: Doomsday</media>
             </appearances>
         </prereq>
     </prereqData>
