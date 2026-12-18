@@ -64,7 +64,7 @@ function findPrereqs(title) {
 
 async function displayPrereqs() {
     prereqList.replaceChildren();
-    if(localStorage.getItem(mediaTitle)) {
+    if(localStorage.getItem(mediaTitle) == "true") {
         heading.textContent = "You have already watched " + mediaTitle + ".";
         essentialsOnlyCheckbox.classList.add("invisible");
         essentialsOnlyLabel.classList.add("invisible");
