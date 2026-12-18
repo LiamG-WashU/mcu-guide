@@ -40,21 +40,21 @@ function findPrereqs(title) {
         if(prereqTitle.nodeName == "media") {
             let prereqMediaTitle = prereqTitle.textContent;
             for(let prereq of [prereqMediaTitle, ...findPrereqs(prereqMediaTitle)]) {
-                if(!prereqMedia.includes(prereq) && !localStorage.getItem(prereq)) prereqMedia.push(prereq);
+                if(!prereqMedia.includes(prereq) && (localStorage.getItem(prereq) != "true")) prereqMedia.push(prereq);
             }
         }
         else {
             let prereqItem = getPrereqItem(prereqTitle.textContent);
             let prereqSatisfied = false;
             for(let appearance of prereqItem.querySelector("appearances").children) {
-                if(prereqMedia.includes(appearance.textContent) || localStorage.getItem(appearance.textContent)) {
+                if(prereqMedia.includes(appearance.textContent) || (localStorage.getItem(appearance.textContent) == "true")) {
                     prereqSatisfied = true;
                 }
             }
             if(!prereqSatisfied) {
                 let prereqMediaTitle = prereqItem.querySelector("appearances").children[0].textContent;
                 for(let prereq of [prereqMediaTitle, ...findPrereqs(prereqMediaTitle)]) {
-                    if(!prereqMedia.includes(prereq) && !localStorage.getItem(prereq)) prereqMedia.push(prereq);
+                    if(!prereqMedia.includes(prereq) && (localStorage.getItem(prereq) != "true")) prereqMedia.push(prereq);
                 }
             }
         }
